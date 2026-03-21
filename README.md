@@ -1,2 +1,3 @@
-# auto-time-tracker-bx8b
-Automated issue comment bot repository
+# Auto Time Tracker Bx8B
+
+Automated issue comment bot repository.
